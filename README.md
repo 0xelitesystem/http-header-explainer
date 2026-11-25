@@ -1,8 +1,8 @@
-# HTTP Header Analyzer
+# HTTP Header Explainer
 
 Paste a raw HTTP response or request header block and get a per-header explanation plus a security posture summary. It parses text only, makes no requests, and runs entirely in your browser with no external dependencies. Works offline.
 
-**Live demo:** https://0xelitesystem.github.io/http-header-analyzer/
+**Live demo:** https://0xelitesystem.github.io/http-header-explainer/
 
 ## Use
 
@@ -36,8 +36,8 @@ Everything runs in your browser as plain text parsing. The tool never fetches a 
 ## Run locally
 
 ```bash
-git clone https://github.com/0xelitesystem/http-header-analyzer
-cd http-header-analyzer
+git clone https://github.com/0xelitesystem/http-header-explainer
+cd http-header-explainer
 ```
 
 Then open `index.html` in any modern browser. Or serve the folder with `python -m http.server 8000` and visit http://localhost:8000.
